@@ -1,0 +1,133 @@
+export default {
+  common: {
+    confirm: 'Confirm',
+    cancel: 'Cancel',
+    search: 'Search',
+    reset: 'Reset',
+    add: 'Add',
+    edit: 'Edit',
+    delete: 'Delete',
+    save: 'Save',
+    submit: 'Submit',
+    back: 'Back',
+    loading: 'Loading...',
+    success: 'Success',
+    error: 'Error',
+    warning: 'Warning',
+    info: 'Info'
+  },
+  login: {
+    title: 'Login',
+    username: 'Username',
+    password: 'Password',
+    loginButton: 'Login',
+    rememberPassword: 'Remember Password',
+    forgotPassword: 'Forgot Password?',
+    noAccount: "Don't have an account?",
+    register: 'Register Now'
+  },
+  register: {
+    title: 'Register',
+    username: 'Username',
+    password: 'Password',
+    confirmPassword: 'Confirm Password',
+    email: 'Email',
+    phone: 'Phone',
+    registerButton: 'Register',
+    hasAccount: 'Already have an account?',
+    login: 'Login Now'
+  },
+  user: {
+    profile: 'Profile',
+    manage: 'User Management',
+    username: 'Username',
+    realName: 'Real Name',
+    email: 'Email',
+    phone: 'Phone',
+    role: 'Role',
+    status: 'Status',
+    createTime: 'Create Time',
+    updateTime: 'Update Time'
+  },
+  laboratory: {
+    list: 'Laboratory List',
+    detail: 'Laboratory Detail',
+    name: 'Laboratory Name',
+    location: 'Location',
+    capacity: 'Capacity',
+    equipment: 'Equipment',
+    status: 'Status',
+    admin: 'Administrator',
+    openTime: 'Open Time',
+    closeTime: 'Close Time'
+  },
+  reservation: {
+    create: 'Create Reservation',
+    list: 'My Reservations',
+    calendar: 'Reservation Calendar',
+    approval: 'Reservation Approval',
+    laboratory: 'Laboratory',
+    startTime: 'Start Time',
+    endTime: 'End Time',
+    purpose: 'Purpose',
+    status: 'Status',
+    approver: 'Approver',
+    approveTime: 'Approve Time'
+  },
+  equipment: {
+    list: 'Equipment List',
+    detail: 'Equipment Detail',
+    name: 'Equipment Name',
+    type: 'Equipment Type',
+    quantity: 'Quantity',
+    available: 'Available',
+    status: 'Status',
+    borrow: 'Borrow',
+    return: 'Return',
+    repair: 'Repair'
+  },
+  statistics: {
+    dashboard: 'Dashboard',
+    reservation: 'Reservation Statistics',
+    laboratory: 'Laboratory Statistics',
+    equipment: 'Equipment Statistics',
+    export: 'Report Export'
+  },
+  notification: {
+    center: 'Notification Center',
+    unread: 'Unread',
+    read: 'Read',
+    all: 'All',
+    markAsRead: 'Mark as Read',
+    markAllAsRead: 'Mark All as Read',
+    delete: 'Delete',
+    batchDelete: 'Batch Delete'
+  },
+  message: {
+    loginSuccess: 'Login Success',
+    logoutSuccess: 'Logout Success',
+    saveSuccess: 'Save Success',
+    deleteSuccess: 'Delete Success',
+    operationSuccess: 'Operation Success',
+    operationFailed: 'Operation Failed',
+    confirmDelete: 'Are you sure to delete?',
+    noPermission: 'No Permission',
+    loginRequired: 'Please login first',
+    networkError: 'Network Error',
+    serverError: 'Server Error'
+  },
+  date: {
+    today: 'Today',
+    yesterday: 'Yesterday',
+    tomorrow: 'Tomorrow',
+    thisWeek: 'This Week',
+    lastWeek: 'Last Week',
+    nextWeek: 'Next Week',
+    thisMonth: 'This Month',
+    lastMonth: 'Last Month',
+    nextMonth: 'Next Month',
+    thisYear: 'This Year',
+    lastYear: 'Last Year',
+    nextYear: 'Next Year'
+  }
+}

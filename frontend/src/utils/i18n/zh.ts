@@ -1,0 +1,133 @@
+export default {
+  common: {
+    confirm: '确认',
+    cancel: '取消',
+    search: '搜索',
+    reset: '重置',
+    add: '新增',
+    edit: '编辑',
+    delete: '删除',
+    save: '保存',
+    submit: '提交',
+    back: '返回',
+    loading: '加载中...',
+    success: '操作成功',
+    error: '操作失败',
+    warning: '警告',
+    info: '提示'
+  },
+  login: {
+    title: '登录',
+    username: '用户名',
+    password: '密码',
+    loginButton: '登录',
+    rememberPassword: '记住密码',
+    forgotPassword: '忘记密码？',
+    noAccount: '还没有账号？',
+    register: '立即注册'
+  },
+  register: {
+    title: '注册',
+    username: '用户名',
+    password: '密码',
+    confirmPassword: '确认密码',
+    email: '邮箱',
+    phone: '手机号',
+    registerButton: '注册',
+    hasAccount: '已有账号？',
+    login: '立即登录'
+  },
+  user: {
+    profile: '个人中心',
+    manage: '用户管理',
+    username: '用户名',
+    realName: '真实姓名',
+    email: '邮箱',
+    phone: '手机号',
+    role: '角色',
+    status: '状态',
+    createTime: '创建时间',
+    updateTime: '更新时间'
+  },
+  laboratory: {
+    list: '实验室列表',
+    detail: '实验室详情',
+    name: '实验室名称',
+    location: '位置',
+    capacity: '容量',
+    equipment: '设备',
+    status: '状态',
+    admin: '管理员',
+    openTime: '开放时间',
+    closeTime: '关闭时间'
+  },
+  reservation: {
+    create: '创建预约',
+    list: '我的预约',
+    calendar: '预约日历',
+    approval: '预约审批',
+    laboratory: '实验室',
+    startTime: '开始时间',
+    endTime: '结束时间',
+    purpose: '用途',
+    status: '状态',
+    approver: '审批人',
+    approveTime: '审批时间'
+  },
+  equipment: {
+    list: '设备列表',
+    detail: '设备详情',
+    name: '设备名称',
+    type: '设备类型',
+    quantity: '数量',
+    available: '可用数量',
+    status: '状态',
+    borrow: '借用',
+    return: '归还',
+    repair: '维修'
+  },
+  statistics: {
+    dashboard: '系统仪表板',
+    reservation: '预约统计',
+    laboratory: '实验室统计',
+    equipment: '设备统计',
+    export: '报表导出'
+  },
+  notification: {
+    center: '通知中心',
+    unread: '未读',
+    read: '已读',
+    all: '全部',
+    markAsRead: '标记为已读',
+    markAllAsRead: '全部标记为已读',
+    delete: '删除',
+    batchDelete: '批量删除'
+  },
+  message: {
+    loginSuccess: '登录成功',
+    logoutSuccess: '退出成功',
+    saveSuccess: '保存成功',
+    deleteSuccess: '删除成功',
+    operationSuccess: '操作成功',
+    operationFailed: '操作失败',
+    confirmDelete: '确定要删除吗？',
+    noPermission: '没有权限',
+    loginRequired: '请先登录',
+    networkError: '网络错误',
+    serverError: '服务器错误'
+  },
+  date: {
+    today: '今天',
+    yesterday: '昨天',
+    tomorrow: '明天',
+    thisWeek: '本周',
+    lastWeek: '上周',
+    nextWeek: '下周',
+    thisMonth: '本月',
+    lastMonth: '上月',
+    nextMonth: '下月',
+    thisYear: '今年',
+    lastYear: '去年',
+    nextYear: '明年'
+  }
+}
